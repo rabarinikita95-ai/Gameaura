@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Complete Safe Gaming Setup Guide — GameAura Blog</title>
+<meta name="description" content="Is your gaming setup secretly hurting you? Learn how to fix posture, eye strain, wrist pain and cable hazards with our complete ergonomic gaming setup guide.">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --purple:#8b5cf6;--purple-dark:#6d28d9;--purple-light:#a78bfa;
+  --cyan:#06b6d4;--pink:#ec4899;
+  --bg:#07090f;--bg2:#0d1117;--card:#0f1623;
+  --border:rgba(139,92,246,0.18);--text:#f1f5f9;--muted:#94a3b8;
+  --grad:linear-gradient(135deg,#8b5cf6,#06b6d4);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Rajdhani',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+a{text-decoration:none;color:inherit;}
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-thumb{background:var(--purple);border-radius:3px;}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:900;background:rgba(7,9,15,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:64px;}
+.nav-logo{font-family:'Orbitron',sans-serif;font-size:1rem;font-weight:900;letter-spacing:3px;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.nav-back{font-family:'Orbitron',sans-serif;font-size:.6rem;letter-spacing:2px;color:var(--muted);border:1px solid var(--border);padding:.4rem 1rem;border-radius:6px;transition:.2s;}
+.nav-back:hover{border-color:var(--purple);color:var(--purple-light);}
+
+/* HERO */
+.hero{padding:120px 5% 60px;max-width:860px;margin:0 auto;}
+.blog-tag{display:inline-block;background:rgba(239,68,68,0.12);border:1px solid rgba(239,68,68,0.3);color:#fca5a5;padding:.35rem 1rem;border-radius:20px;font-family:'Orbitron',sans-serif;font-size:.58rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.4rem;}
+h1{font-family:'Orbitron',sans-serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:900;line-height:1.1;margin-bottom:1.2rem;}
+.grad-text{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hero-sub{font-size:1.1rem;color:var(--muted);max-width:600px;margin-bottom:2rem;}
+.meta-row{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-bottom:2.5rem;}
+.meta-item{font-size:.82rem;color:var(--muted);}
+.meta-item strong{color:var(--purple-light);}
+
+/* STAT STRIP */
+.stat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.5rem;margin-bottom:3rem;}
+.stat-box{text-align:center;}
+.stat-n{font-family:'Orbitron',sans-serif;font-size:2rem;font-weight:700;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.stat-l{font-size:.8rem;color:var(--muted);margin-top:.2rem;}
+
+/* ARTICLE BODY */
+.article{max-width:860px;margin:0 auto;padding:0 5% 80px;}
+.article h2{font-family:'Orbitron',sans-serif;font-size:1.3rem;font-weight:700;margin:2.5rem 0 1rem;color:var(--text);}
+.article h3{font-family:'Orbitron',sans-serif;font-size:.95rem;font-weight:600;color:var(--purple-light);margin:1.8rem 0 .75rem;letter-spacing:1px;}
+.article p{font-size:1rem;color:var(--muted);margin-bottom:1rem;line-height:1.85;}
+.article strong{color:var(--text);}
+
+/* DANGER CARD */
+.danger-card{background:rgba(239,68,68,0.07);border:1px solid rgba(239,68,68,0.22);border-radius:12px;padding:1.5rem;margin:1.5rem 0;}
+.danger-card .dc-tag{font-family:'Orbitron',sans-serif;font-size:.6rem;letter-spacing:2px;color:#fca5a5;text-transform:uppercase;margin-bottom:.75rem;}
+.danger-card h3{color:#fca5a5;margin:0 0 .5rem;font-size:1rem;}
+.danger-card p{font-size:.92rem;}
+.fix-tag{display:inline-block;background:rgba(6,182,212,0.12);border:1px solid rgba(6,182,212,0.25);color:#67e8f9;padding:.2rem .7rem;border-radius:4px;font-size:.75rem;font-weight:600;margin-bottom:.4rem;}
+
+/* TIP BOX */
+.tip-box{background:rgba(6,182,212,0.07);border:1px solid rgba(6,182,212,0.2);border-radius:12px;padding:1.5rem;margin:1.5rem 0;}
+.tip-box .tb-tag{font-family:'Orbitron',sans-serif;font-size:.6rem;letter-spacing:2px;color:#67e8f9;text-transform:uppercase;margin-bottom:.75rem;}
+
+/* RULE GRID */
+.rule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.5rem 0;}
+.rule-box{background:rgba(6,182,212,0.08);border:1px solid rgba(6,182,212,0.18);border-radius:10px;padding:1.2rem;text-align:center;}
+.rule-n{font-family:'Orbitron',sans-serif;font-size:1.6rem;font-weight:700;color:var(--cyan);margin-bottom:.4rem;}
+.rule-l{font-size:.8rem;color:var(--muted);line-height:1.5;}
+
+/* PRODUCT RECO */
+.product-reco{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;margin:1.5rem 0;display:flex;align-items:center;gap:1.2rem;}
+.prod-emoji{font-size:2.5rem;flex-shrink:0;}
+.prod-info h4{font-family:'Orbitron',sans-serif;font-size:.8rem;margin-bottom:.3rem;}
+.prod-info p{font-size:.85rem;color:var(--muted);margin-bottom:.5rem;}
+.prod-price{font-family:'Orbitron',sans-serif;font-size:.9rem;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.shop-link{font-size:.75rem;color:var(--purple-light);border:1px solid var(--border);padding:.3rem .8rem;border-radius:6px;margin-left:auto;flex-shrink:0;white-space:nowrap;}
+.shop-link:hover{border-color:var(--purple);}
+
+/* CTA BAND */
+.cta-section{background:linear-gradient(135deg,rgba(139,92,246,.12),rgba(6,182,212,.08));border:1px solid var(--border);border-radius:16px;padding:2.5rem;text-align:center;margin:3rem 0;}
+.cta-section h2{font-family:'Orbitron',sans-serif;font-size:1.4rem;margin-bottom:.8rem;}
+.cta-section p{color:var(--muted);margin-bottom:1.5rem;}
+.cta-btn{display:inline-block;background:var(--grad);color:#fff;padding:.8rem 2rem;border-radius:8px;font-family:'Orbitron',sans-serif;font-size:.65rem;letter-spacing:2px;text-transform:uppercase;}
+.cta-btn:hover{opacity:.88;}
+
+/* FOOTER */
+footer{background:var(--card);border-top:1px solid var(--border);padding:2rem 5%;text-align:center;}
+footer p{font-size:.82rem;color:var(--muted);}
+footer a{color:var(--purple-light);}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">GAMEAURA</a>
+  <a href="index.html" class="nav-back">← Back to Store</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="blog-tag">⚠️ Setup Safety Guide</span>
+  <h1>The Complete <span class="grad-text">Safe Gaming</span> Setup Guide</h1>
+  <p class="hero-sub">Is your setup secretly hurting you? Learn how to fix posture, eye strain, wrist pain, and cable hazards — before the damage is done.</p>
+
+  <div class="meta-row">
+    <span class="meta-item">By <strong>GameAura Team</strong></span>
+    <span class="meta-item">📅 <strong>2025</strong></span>
+    <span class="meta-item">⏱️ <strong>5 min read</strong></span>
+    <span class="meta-item">🏷️ <strong>Ergonomics · Health · Setup</strong></span>
+  </div>
+
+  <div class="stat-strip">
+    <div class="stat-box">
+      <div class="stat-n">73%</div>
+      <div class="stat-l">of gamers develop posture-related pain within 2 years</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-n">6hrs</div>
+      <div class="stat-l">average daily gaming time in India</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-n">₹0</div>
+      <div class="stat-l">cost to fix most ergonomic problems today</div>
+    </div>
+  </div>
+</div>
+
+<!-- ARTICLE -->
+<div class="article">
+
+  <h2>Why Gaming Setup Safety Actually Matters</h2>
+  <p>Most gamers obsess over frame rates, refresh rates, and RGB lighting. But there's one thing almost nobody talks about until it's too late — what a <strong>badly designed setup</strong> is doing to your body every single day.</p>
+  <p>You might feel fine now. But repetitive strain injuries, chronic back pain, and eye damage build slowly and silently. After just 2 years of daily gaming in a poor setup, over 73% of gamers report some form of physical discomfort. The good news? Almost all of it is completely preventable.</p>
+  <p>This guide covers every danger zone in a typical gaming setup — and exactly how to fix it, at every budget.</p>
+
+  <h2>The 4 Silent Setup Dangers</h2>
+
+  <div class="danger-card">
+    <div class="dc-tag">Danger #1</div>
+    <h3>👁️ Eye Strain from Bad Monitor Positioning</h3>
+    <p>Gaming in a dark room with a bright monitor, or looking down at a low screen, causes your eyes to work overtime. After months of this, you'll notice headaches, blurry vision, and difficulty focusing — even away from the screen.</p>
+    <p><span class="fix-tag">✅ Fix</span><br>
+    Position your monitor so the <strong>top of the screen is at eye level</strong>. Sit about arm's length away. Add a <strong>bias light</strong> (an LED strip behind your monitor) to reduce the contrast between the bright screen and the dark room. Under ₹500 on any e-commerce site.</p>
+  </div>
+
+  <div class="danger-card">
+    <div class="dc-tag">Danger #2</div>
+    <h3>🦴 Back & Neck Pain from Wrong Chair Height</h3>
+    <p>If your feet aren't resting flat on the floor, your pelvis tilts forward, which curves your lower spine unnaturally. Do this for 6 hours a day and you're building a chronic back problem that takes months to fix.</p>
+    <p><span class="fix-tag">✅ Fix</span><br>
+    Adjust your chair so your <strong>thighs are parallel to the floor</strong>, feet flat, and your lumbar (lower back) is supported. A good ergonomic gaming chair makes this automatic — but you can also use a lumbar support cushion on any chair for under ₹800.</p>
+  </div>
+
+  <div class="danger-card">
+    <div class="dc-tag">Danger #3</div>
+    <h3>🤝 Wrist Damage from Incorrect Desk Height</h3>
+    <p>If your desk is too high, your wrists bend upward while you type and use your mouse. This puts constant pressure on the carpal tunnel — the narrow passage in your wrist — and can lead to pain, numbness, and in serious cases, permanent nerve damage.</p>
+    <p><span class="fix-tag">✅ Fix</span><br>
+    Set your desk height so your <strong>elbows are at 90°</strong> when your hands rest on the keyboard. Your wrists should be neutral — not bent up or down. A <strong>wrist rest</strong> costs as little as ₹300 and makes a huge difference.</p>
+  </div>
+
+  <div class="danger-card">
+    <div class="dc-tag">Danger #4</div>
+    <h3>🔌 Fire Hazard from Cable Chaos</h3>
+    <p>A tangled mess of cables under your desk isn't just ugly — it's a genuine safety risk. Overloaded extension boards, cables pinched under desk legs, and poor ventilation around power strips are a leading cause of electrical fires in home offices.</p>
+    <p><span class="fix-tag">✅ Fix</span><br>
+    Use <strong>cable management clips</strong> to route cables along desk edges. Use <strong>velcro ties</strong> to bundle cables together. Get a dedicated <strong>surge protector</strong> (not just a regular extension board) and never overload it.</p>
+  </div>
+
+  <h2>The GameAura 3-3-3 Healthy Gaming Rule</h2>
+  <p>Even with a perfect ergonomic setup, your body needs movement. Here's our simple rule that takes zero effort to implement:</p>
+
+  <div class="rule-grid">
+    <div class="rule-box">
+      <div class="rule-n">3 hrs</div>
+      <div class="rule-l">Stand up and stretch for at least 3 minutes every 3 hours</div>
+    </div>
+    <div class="rule-box">
+      <div class="rule-n">20-20</div>
+      <div class="rule-l">Every 20 minutes, look at something 20 feet away for 20 seconds</div>
+    </div>
+    <div class="rule-box">
+      <div class="rule-n">Pre-session</div>
+      <div class="rule-l">Check your posture before every session — sit back, feet flat, screen level</div>
+    </div>
+  </div>
+
+  <h2>Recommended Ergonomic Products</h2>
+  <p>All of these are available on GameAura with fast delivery across India:</p>
+
+  <div class="product-reco">
+    <div class="prod-emoji">🪑</div>
+    <div class="prod-info">
+      <h4>AuraX Pro Gaming Chair</h4>
+      <p>Adjustable lumbar support, 4D armrests, footrest — built for long sessions</p>
+      <div class="prod-price">₹18,999 <span style="color:#475569;text-decoration:line-through;font-size:.8rem;">₹24,999</span></div>
+    </div>
+    <a href="index.html" class="shop-link">Shop Now →</a>
+  </div>
+
+  <div class="product-reco">
+    <div class="prod-emoji">⌨️</div>
+    <div class="prod-info">
+      <h4>TactStorm RGB Keyboard with Wrist Rest</h4>
+      <p>Low-profile keys, ergonomic angle, included wrist rest pad</p>
+      <div class="prod-price">₹4,499 <span style="color:#475569;text-decoration:line-through;font-size:.8rem;">₹6,999</span></div>
+    </div>
+    <a href="index.html" class="shop-link">Shop Now →</a>
+  </div>
+
+  <div class="product-reco">
+    <div class="prod-emoji">🖥️</div>
+    <div class="prod-info">
+      <h4>NovaMon 27" 165Hz — Eye Care Panel</h4>
+      <p>Flicker-free, low blue light, height adjustable stand included</p>
+      <div class="prod-price">₹22,999 <span style="color:#475569;text-decoration:line-through;font-size:.8rem;">₹29,999</span></div>
+    </div>
+    <a href="index.html" class="shop-link">Shop Now →</a>
+  </div>
+
+  <div class="tip-box">
+    <div class="tb-tag">💡 Quick Start Checklist</div>
+    <p style="font-size:.92rem;">Before your next gaming session, check all of these:</p>
+    <p style="font-size:.92rem;margin-top:.75rem;">
+      ☐ &nbsp;Monitor top at eye level<br>
+      ☐ &nbsp;Feet flat on floor<br>
+      ☐ &nbsp;Elbows at 90°, wrists neutral<br>
+      ☐ &nbsp;Bias light on behind monitor<br>
+      ☐ &nbsp;Surge protector — not overloaded<br>
+      ☐ &nbsp;20-20-20 reminder set on phone
+    </p>
+  </div>
+
+  <h2>Final Thoughts</h2>
+  <p>Your gaming setup should make you feel <strong>better</strong> — not worse. The good news is that fixing 90% of ergonomic problems costs nothing but a few minutes of adjustment. The remaining 10% — a proper chair, monitor stand, or wrist rest — costs less than a single AAA game title.</p>
+  <p>Don't wait until you feel pain. By then, the damage is already happening. Start with the free fixes today, and upgrade your gear when you're ready.</p>
+
+  <div class="cta-section">
+    <h2>Ready to Build a <span class="grad-text">Safer Setup?</span></h2>
+    <p>Browse GameAura's full collection of ergonomic gaming chairs, monitors, and accessories — built for gamers who play seriously.</p>
+    <a href="index.html" class="cta-btn">Shop Ergonomic Gaming Gear →</a>
+  </div>
+
+</div>
+
+<footer>
+  <p style="margin-bottom:.5rem;font-size:1rem;font-weight:600;color:var(--purple-light);letter-spacing:2px;font-family:'Orbitron',sans-serif;">GAMEAURA</p>
+  <p>© 2025 GameAura · Level Up Your Setup · India &nbsp;·&nbsp; <a href="index.html">Back to Store</a></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Gaming Setup Trends 2025 — GameAura Blog</title>
+<meta name="description" content="From ultrawide curved monitors to minimalist wireless setups — here are the biggest gaming setup trends dominating the community in 2025.">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --purple:#8b5cf6;--purple-dark:#6d28d9;--purple-light:#a78bfa;
+  --cyan:#06b6d4;--pink:#ec4899;
+  --bg:#07090f;--bg2:#0d1117;--card:#0f1623;
+  --border:rgba(139,92,246,0.18);--text:#f1f5f9;--muted:#94a3b8;
+  --grad:linear-gradient(135deg,#8b5cf6,#06b6d4);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Rajdhani',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
+a{text-decoration:none;color:inherit;}
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-thumb{background:var(--purple);border-radius:3px;}
+
+nav{position:fixed;top:0;width:100%;z-index:900;background:rgba(7,9,15,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:64px;}
+.nav-logo{font-family:'Orbitron',sans-serif;font-size:1rem;font-weight:900;letter-spacing:3px;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.nav-back{font-family:'Orbitron',sans-serif;font-size:.6rem;letter-spacing:2px;color:var(--muted);border:1px solid var(--border);padding:.4rem 1rem;border-radius:6px;transition:.2s;}
+.nav-back:hover{border-color:var(--purple);color:var(--purple-light);}
+
+.hero{padding:120px 5% 60px;max-width:860px;margin:0 auto;}
+.blog-tag{display:inline-block;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.3);color:#fbbf24;padding:.35rem 1rem;border-radius:20px;font-family:'Orbitron',sans-serif;font-size:.58rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.4rem;}
+h1{font-family:'Orbitron',sans-serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:900;line-height:1.1;margin-bottom:1.2rem;}
+.grad-text{background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hero-sub{font-size:1.1rem;color:var(--muted);max-width:600px;margin-bottom:2rem;}
+.meta-row{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;margin-bottom:2.5rem;}
+.meta-item{font-size:.82rem;color:var(--muted);}
+.meta-item strong{color:var(--purple-light);}
+
+.article{max-width:860px;margin:0 auto;padding:0 5% 80px;}
+.article h2{font-family:'Orbitron',sans-serif;font-size:1.3rem;font-weight:700;margin:2.5rem 0 1rem;color:var(--text);}
+.article p{font-size:1rem;color:var(--muted);margin-bottom:1rem;line-height:1.85;}
+.article strong{color:var(--text);}
+
+/* TREND CARD */
+.trend-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.8rem;margin:1.5rem 0;position:relative;overflow:hidden;}
+.trend-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad);}
+.trend-num{font-family:'Orbitron',sans-serif;font-size:3.5rem;font-weight:900;color:rgba(139,92,246,0.15);position:absolute;top:.5rem;right:1.2rem;line-height:1;}
+.trend-badge{display:inline-block;padding:.25rem .8rem;border-radius:12px;font-size:.65rem;font-family:'Orbitron',sans-serif;letter-spacing:1px;margin-bottom:.75rem;}
+.badge-hot{background:linear-gradient(135deg,#8b5cf6,#06b6d4);color:#fff;}
+.badge-rising{background:rgba(6,182,212,0.15);border:1px solid rgba(6,182,212,0.3);color:#67e8f9;}
+.badge-new{background:rgba(236,72,153,0.15);border:1px solid rgba(236,72,153,0.3);color:#f9a8d4;}
+.badge-fav{background:rgba(139,92,246,0.15);border:1px solid rgba(139,92,246,0.3);color:#a78bfa;}
+.trend-card h3{font-family:'Orbitron',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:.7rem;color:var(--text);}
+.trend-card p{font-size:.95rem;color:var(--muted);line-height:1.75;margin-bottom:.75rem;}
+.why-box{background:rgba(139,92,246,0.07);border-left:3px solid var(--purple);padding:.75rem 1rem;border-radius:0 8px 8px 0;margin-top:.75rem;}
+.why-box p{font-size:.88rem;color:var(--muted);margin:0;}
+.why-box strong{color:var(--purple-light);}
+
+/* BUDGET TABLE */
+.budget-table{width:100%;border-collapse:collapse;margin:1.5rem 0;border-radius:10px;overflow:hidden;}
+.budget-table th{background:rgba(139,92,246,0.15);color:var(--purple-light);font-family:'Orbitron',sans-serif;font-size:.65rem;letter-spacing:1.5px;text-transform:uppercase;padding:.75rem 1rem;text-align:left;}
+.budget-table td{background:rgba(255,255,255,0.02);border-top:1px solid rgba(255,255,255,0.04);padding:.75rem 1rem;font-size:.9rem;color:var(--muted);}
+.budget-table td strong{color:var(--text);}
+.budget-table tr:hover td{background:rgba(139,92,246,0.05);}
+
+/* PRODUCT RECO */
+.product-reco{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.2rem 1.5rem;margin:.75rem 0;display:flex;align-items:center;gap:1rem;}
+.prod-emoji{font-size:2rem;flex-shrink:0;}
+.prod-info h4{font-family:'Orbitron',sans-serif;font-size:.75rem;margin-bottom:.2rem;}
+.prod-info p{font-size:.82rem;color:var(--muted);}
+.prod-price{font-family:'Orbitron',sans-serif;font-size:.88rem;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-top:.3rem;}
+.shop-link{font-size:.72rem;color:var(--purple-light);border:1px solid var(--border);padding:.3rem .8rem;border-radius:6px;margin-left:auto;flex-shrink:0;white-space:nowrap;}
+
+/* QUICK PICKS */
+.quick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:1.5rem 0;}
+.quick-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.2rem;text-align:center;}
+.quick-card .qc-emoji{font-size:2rem;margin-bottom:.5rem;}
+.quick-card h4{font-family:'Orbitron',sans-serif;font-size:.7rem;margin-bottom:.3rem;}
+.quick-card p{font-size:.8rem;color:var(--muted);}
+
+.cta-section{background:linear-gradient(135deg,rgba(139,92,246,.12),rgba(6,182,212,.08));border:1px solid var(--border);border-radius:16px;padding:2.5rem;text-align:center;margin:3rem 0;}
+.cta-section h2{font-family:'Orbitron',sans-serif;font-size:1.4rem;margin-bottom:.8rem;}
+.cta-section p{color:var(--muted);margin-bottom:1.5rem;}
+.cta-btn{display:inline-block;background:var(--grad);color:#fff;padding:.8rem 2rem;border-radius:8px;font-family:'Orbitron',sans-serif;font-size:.65rem;letter-spacing:2px;text-transform:uppercase;}
+
+footer{background:var(--card);border-top:1px solid var(--border);padding:2rem 5%;text-align:center;}
+footer p{font-size:.82rem;color:var(--muted);}
+footer a{color:var(--purple-light);}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">GAMEAURA</a>
+  <a href="index.html" class="nav-back">← Back to Store</a>
+</nav>
+
+<div class="hero">
+  <span class="blog-tag">🔥 Market Trends 2025</span>
+  <h1>Top Gaming Setup <span class="grad-text">Trends</span> Dominating 2025</h1>
+  <p class="hero-sub">From ultrawide curved monitors to minimalist wireless setups — here's what the community is building right now and why it matters for your next upgrade.</p>
+
+  <div class="meta-row">
+    <span class="meta-item">By <strong>GameAura Team</strong></span>
+    <span class="meta-item">📅 <strong>2025</strong></span>
+    <span class="meta-item">⏱️ <strong>6 min read</strong></span>
+    <span class="meta-item">🏷️ <strong>Trends · Gear · Battlestations</strong></span>
+  </div>
+</div>
+
+<div class="article">
+
+  <p>The gaming setup world moves fast. What was cutting-edge in 2023 is now standard — and new aesthetics, technologies, and setups are taking over community feeds daily. Whether you're planning your first build or your tenth upgrade, knowing what's trending helps you spend smarter and build better.</p>
+  <p>Here are the <strong>4 biggest gaming setup trends of 2025</strong> — with budget picks at every level.</p>
+
+  <h2>The Top 4 Trends Right Now</h2>
+
+  <!-- TREND 1 -->
+  <div class="trend-card">
+    <div class="trend-num">01</div>
+    <span class="trend-badge badge-hot">🔥 Trending</span>
+    <h3>Ultrawide Curved Monitors</h3>
+    <p>The dual-monitor era is fading. In 2025, serious gamers and streamers are switching to single <strong>34-inch ultrawide curved panels</strong> for a cleaner, more immersive experience. The 21:9 aspect ratio gives you more horizontal screen real estate, eliminates the bezel in the middle of your view, and looks incredible on camera.</p>
+    <p>The move is driven by falling prices — what cost ₹50,000+ two years ago is now available under ₹30,000. Popular picks include panels with 144Hz+ refresh rates, 1ms response time, and AMD FreeSync or NVIDIA G-Sync compatibility.</p>
+    <div class="why-box">
+      <p><strong>Why it works:</strong> One beautiful wide screen looks far more aesthetic than two monitors at different heights. It also simplifies cable management significantly.</p>
+    </div>
+  </div>
+
+  <!-- TREND 2 -->
+  <div class="trend-card">
+    <div class="trend-num">02</div>
+    <span class="trend-badge badge-rising">⬆️ Rising Fast</span>
+    <h3>Minimalist Wireless Setups</h3>
+    <p>The "clean desk" aesthetic is taking over battlestation communities. The formula: a wide desk mat, a wireless keyboard and mouse, hidden cable channels, and nothing on the desk surface that doesn't have a purpose. The result is a setup that <strong>photographs beautifully and feels incredible to use</strong>.</p>
+    <p>The rise of reliable wireless peripherals under ₹3,000 has made this trend accessible. Brands have solved the latency issues that plagued wireless gaming gear — modern wireless mice now perform on par with wired for competitive play.</p>
+    <div class="why-box">
+      <p><strong>Why it works:</strong> A clean surface reduces mental clutter, makes your setup look premium, and is far easier to clean and rearrange.</p>
+    </div>
+  </div>
+
+  <!-- TREND 3 -->
+  <div class="trend-card">
+    <div class="trend-num">03</div>
+    <span class="trend-badge badge-new">🆕 New Wave</span>
+    <h3>65% Compact Mechanical Keyboards</h3>
+    <p>Full-size keyboards are losing ground to compact 65% layouts — which include arrow keys but drop the numpad and most function keys. The result is a <strong>smaller footprint, more mouse space, and a cleaner desk look</strong>. Pair one with custom keycaps in your colour theme and your setup instantly looks curated.</p>
+    <p>Hot-swappable switches — allowing you to change keyboard switches without soldering — have made keyboard customisation more accessible. The community around custom keyboards in India is growing rapidly in 2025.</p>
+    <div class="why-box">
+      <p><strong>Why it works:</strong> More mousepad space means better aim in FPS games. Compact keyboards also look significantly more aesthetic in photos and streams.</p>
+    </div>
+  </div>
+
+  <!-- TREND 4 -->
+  <div class="trend-card">
+    <div class="trend-num">04</div>
+    <span class="trend-badge badge-fav">💜 Community Favourite</span>
+    <h3>Ambient Bias Lighting Kits</h3>
+    <p>Bias lighting — LED strips placed behind monitors, under desks, and along shelves — has gone from streamer luxury to standard setup element. <strong>Screen-synced ambient lighting</strong> that reacts to what's happening on screen has exploded in popularity, creating an immersive experience that looks stunning on camera.</p>
+    <p>Kits like Govee and DIY WLED setups have made this incredibly affordable. A full behind-monitor + desk edge setup can be done for under ₹2,000, and the visual impact is massive.</p>
+    <div class="why-box">
+      <p><strong>Why it works:</strong> Bias lighting also reduces eye strain significantly — making it both an aesthetic upgrade AND a health upgrade. Two wins in one.</p>
+    </div>
+  </div>
+
+  <h2>Budget Guide — How to Ride Each Trend</h2>
+
+  <table class="budget-table">
+    <tr>
+      <th>Trend</th>
+      <th>Entry Level</th>
+      <th>Mid Range</th>
+      <th>Premium</th>
+    </tr>
+    <tr>
+      <td><strong>Ultrawide Monitor</strong></td>
+      <td>₹18,000 – ₹22,000</td>
+      <td>₹24,000 – ₹32,000</td>
+      <td>₹40,000+</td>
+    </tr>
+    <tr>
+      <td><strong>Wireless Peripherals</strong></td>
+      <td>₹1,500 – ₹3,000</td>
+      <td>₹3,000 – ₹6,000</td>
+      <td>₹8,000+</td>
+    </tr>
+    <tr>
+      <td><strong>65% Keyboard</strong></td>
+      <td>₹2,500 – ₹4,000</td>
+      <td>₹4,000 – ₹8,000</td>
+      <td>₹12,000+</td>
+    </tr>
+    <tr>
+      <td><strong>Bias Lighting Kit</strong></td>
+      <td>₹500 – ₹1,500</td>
+      <td>₹1,500 – ₹3,500</td>
+      <td>₹5,000+</td>
+    </tr>
+  </table>
+
+  <h2>New Arrivals on GameAura</h2>
+  <p>We've just stocked products built around each of these trends:</p>
+
+  <div class="product-reco">
+    <div class="prod-emoji">🖥️</div>
+    <div class="prod-info">
+      <h4>NovaMon 27" 165Hz IPS Monitor</h4>
+      <p>Height adjustable, flicker-free, low blue light — perfect starting point</p>
+      <div class="prod-price">₹22,999 <span style="color:#475569;text-decoration:line-through;font-size:.8rem;">₹29,999</span></div>
+    </div>
+    <a href="index.html" class="shop-link">Shop Now →</a>
+  </div>
+
+  <div class="product-reco">
+    <div class="prod-emoji">🖱️</div>
+    <div class="prod-info">
+      <h4>GlideX Pro Wireless Mouse</h4>
+      <p>26K DPI, 70-hour battery, ultra-lightweight — zero compromise wireless</p>
+      <div class="prod-price">₹2,799 <span style="color:#475569;text-decoration:line-through;font-size:.8rem;">₹4,499</span></div>
+    </div>
+    <a href="index.html" class="shop-link">Shop Now →</a>
+  </div>
+
+  <div class="product-reco">
+    <div class="prod-emoji">⌨️</div>
+    <div class="prod-info">
+      <h4>TactStorm RGB Mechanical Keyboard</h4>
+      <p>Hot-swappable switches, per-key RGB, aircraft-grade aluminium frame</p>
+      <div class="prod-price">₹4,499 <span style="color:#475569;text-decoration:line-through;font-size:.8rem;">₹6,999</span></div>
+    </div>
+    <a href="index.html" class="shop-link">Shop Now →</a>
+  </div>
+
+  <h2>The Bottom Line</h2>
+  <p>You don't need to adopt every trend at once. Pick the one that will have the <strong>biggest visual or functional impact</strong> on your current setup and start there. Bias lighting gives you the most bang for your buck. An ultrawide monitor is the single biggest upgrade if you're still on a standard 24" panel.</p>
+  <p>The goal isn't to have the most gear — it's to have the <strong>right gear, arranged beautifully</strong>, that makes you excited to sit down every single day.</p>
+
+  <div class="cta-section">
+    <h2>Build the Setup You've <span class="grad-text">Always Wanted</span></h2>
+    <p>Explore GameAura's full collection — gear selected for both performance and aesthetics, shipped fast across India.</p>
+    <a href="index.html" class="cta-btn">Shop the Full Collection →</a>
+  </div>
+
+</div>
+
+<footer>
+  <p style="margin-bottom:.5rem;font-size:1rem;font-weight:600;color:var(--purple-light);letter-spacing:2px;font-family:'Orbitron',sans-serif;">GAMEAURA</p>
+  <p>© 2025 GameAura · Level Up Your Setup · India &nbsp;·&nbsp; <a href="index.html">Back to Store</a></p>
+</footer>
+
+</body>
+</html>
